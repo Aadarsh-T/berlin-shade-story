@@ -1,0 +1,16 @@
+buffer_m,heat_class,trees_per_km,recent_trees_per_km
+30,günstig,56.7,3.18
+30,nicht bewertet,29.6,2.31
+30,sehr ungünstig,83.1,9.34
+30,ungünstig,77.5,7.51
+30,weniger günstig,67.2,4.96
+50,günstig,69.2,3.9
+50,nicht bewertet,39.9,3.08
+50,sehr ungünstig,110.4,11.95
+50,ungünstig,100.2,9.59
+50,weniger günstig,84.9,6.16
+100,günstig,104.4,5.92
+100,nicht bewertet,67.0,5.36
+100,sehr ungünstig,189.8,19.68
+100,ungünstig,167.0,15.78
+100,weniger günstig,134.2,9.75

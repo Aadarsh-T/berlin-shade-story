@@ -1,0 +1,32 @@
+{
+ "trees": {
+  "trees_downloaded": 434765,
+  "trees_with_geometry": 434765,
+  "trees_with_planting_year": 432999,
+  "trees_recent": 32744,
+  "trees_old": 46210
+ },
+ "blocks": {
+  "blocks_total": 26613,
+  "blocks_with_residents": 15092,
+  "residents_total": 3913505,
+  "residents_65plus": 747652,
+  "residents_in_rated_blocks": 3852457,
+  "rating_values": [
+   "günstig",
+   "sehr ungünstig",
+   "ungünstig",
+   "weniger günstig"
+  ]
+ },
+ "city_trees_per_km": 84.59666602746323,
+ "hot_labels": [
+  "sehr ungünstig",
+  "ungünstig"
+ ],
+ "params": {
+  "buffer_m": 50,
+  "recent_from": 2015,
+  "old_age": 80
+ }
+}
